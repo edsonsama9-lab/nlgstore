@@ -1,6 +1,289 @@
 {
- "updatedAt": "2026-11-28T15:41-03:00",
+ "updatedAt": "2026-11-30T11:24-03:00",
  "products": [
+  {
+   "id": "B0HGGNZY3Y",
+   "name": "EA Sports FC 27 - PlayStation 5 (Mídia Física)",
+   "cat": "jogos",
+   "store": "amazon",
+   "price": 260.55,
+   "oldPrice": 379.9,
+   "tag": "Cyber Monday",
+   "img": "https://m.media-amazon.com/images/I/716TAfDJvhL._AC_SX466_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0DSWJBS8D",
+   "name": "Controle sem fio PlayStation DualSense Edge Midnight Black - PS5",
+   "cat": "dualsense",
+   "store": "amazon",
+   "price": 1124.0,
+   "oldPrice": 1449.9,
+   "tag": "Cyber Monday",
+   "coupon": "25PRIMEBF",
+   "img": "https://m.media-amazon.com/images/I/61dsEJl7yNL._AC_SX679_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0DSWJBS8D?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0CVQXRTTX",
+   "name": "Fone de Ouvido sem fio PlayStation PULSE Explore - PS5",
+   "cat": "headsets",
+   "store": "amazon",
+   "price": 724.9,
+   "oldPrice": 1049.9,
+   "tag": "Cyber Monday",
+   "coupon": "25PRIMEBF",
+   "img": "https://m.media-amazon.com/images/I/51ZV9sUq9xL._AC_SX679_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0CVQXRTTX?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0CXK8LVM7",
+   "name": "Headset sem fio PlayStation PULSE Elite Branco - PS5",
+   "cat": "headsets",
+   "store": "amazon",
+   "price": 767.06,
+   "oldPrice": 999.9,
+   "tag": "Cyber Monday",
+   "coupon": "25PRIMEBF",
+   "img": "https://m.media-amazon.com/images/I/61n09I4s-YL._AC_SX679_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0CXK8LVM7?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0GYG4P437",
+   "name": "Notebook Dell 15 Intel Core 3 100U 8GB DDR5 512GB SSD NVMe 15.6\" FHD 120Hz",
+   "cat": "notebooks",
+   "store": "amazon",
+   "price": 3199.0,
+   "oldPrice": 4399.0,
+   "tag": "Cyber Monday",
+   "img": "https://m.media-amazon.com/images/I/5152rTpvy5L._AC_SY450_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0GYG4P437?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0F6NLFZCW",
+   "name": "Tablet Samsung Galaxy Tab S10 FE+ WiFi 128GB 8GB Tela 13.1\" 90Hz S Pen + Capa",
+   "cat": "celulares",
+   "store": "amazon",
+   "price": 2699.1,
+   "oldPrice": 5999.0,
+   "tag": "Cyber Monday",
+   "img": "https://m.media-amazon.com/images/I/511Axq41kwL._AC_SX425_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0F6NLFZCW?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0CT3SGHXL",
+   "name": "Relógio Garmin Forerunner 165 43mm GPS e Monitor Cardíaco Preto",
+   "cat": "celulares",
+   "store": "amazon",
+   "price": 1709.05,
+   "oldPrice": 2749.0,
+   "tag": "Cyber Monday",
+   "img": "https://m.media-amazon.com/images/I/61m+fKy7wzL._AC_SY355_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0CT3SGHXL?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "B0CHZGG25V",
+   "name": "Fechadura Digital Biométrica Wi-Fi Inteligente Kuanttum Delta Pro",
+   "cat": "casa",
+   "store": "amazon",
+   "price": 300.1,
+   "oldPrice": 399.9,
+   "tag": "Cyber Monday",
+   "img": "https://m.media-amazon.com/images/I/41G3rV--N0L._AC_SX425_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0CHZGG25V?tag=nlgstore-20",
+   "available": true
+  },
+  {
+   "id": "1005010148896613",
+   "name": "Monitor Portátil Gamer ARZOPA Z3FC 16.1\" 2.5K 180Hz 107% sRGB",
+   "cat": "monitores",
+   "store": "ali",
+   "price": 576.44,
+   "oldPrice": 2118.64,
+   "tag": "Cyber Monday",
+   "coupon": "BLACKAE4",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc21fc72972fd4ba7b4cb75dc4e6492a4P.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c3FNeRlF",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "1005009168167452",
+   "name": "Teclado Magnético Gamer AKKO TAC75 HE 75% Rapid Trigger 8K RGB",
+   "cat": "teclados",
+   "store": "ali",
+   "price": 222.6,
+   "oldPrice": 587.63,
+   "tag": "Cyber Monday",
+   "coupon": "BLACKAE2",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se50c253ab5fa483db749201367389912I.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c4FAfDwH",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "1005008706702583",
+   "name": "Mouse Gamer Sem Fio ATK VXE Dragonfly R1 PAW3395 Tri-Mode",
+   "cat": "mouse",
+   "store": "ali",
+   "price": 96.86,
+   "oldPrice": 280.07,
+   "tag": "Cyber Monday",
+   "coupon": "AFFBF01",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2f6ced6b04ef43f9861e75b32447fc52m.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c3YkQQQ1",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "1005010182516019",
+   "name": "Controle 8BitDo Pro 3 Sem Fio com Sticks TMR (Switch 1/2, PC e Apple)",
+   "cat": "controles",
+   "store": "ali",
+   "price": 216.01,
+   "oldPrice": 419.98,
+   "tag": "Cyber Monday",
+   "coupon": "AFFBF03",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7c7b865d3f704637835f981e0bec32df1.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c4nb97Ff",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "1005005445585329",
+   "name": "SSD NVMe M.2 2280 Netac NV3000 PCIe 3.0 até 3500MB/s",
+   "cat": "armazenamento",
+   "store": "ali",
+   "price": 173.01,
+   "oldPrice": 358.06,
+   "tag": "Cyber Monday",
+   "coupon": "AFFBF02",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S26d8165262064182bff37c9170d6f8ade.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c3RzZXtL",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "1005007871648778",
+   "name": "Memória RAM Desktop CUSU DDR4 / DDR5 (3200MHz ~ 6400MHz)",
+   "cat": "ram",
+   "store": "ali",
+   "price": 246.64,
+   "oldPrice": 765.38,
+   "tag": "Cyber Monday",
+   "coupon": "AFFBF03",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S16fe5579fae2488d974fc35b2cf2f8ebc.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c38nRV5F",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "1005006960459370",
+   "name": "Headphone Bluetooth UGREEN Max5c ANC 43dB Hi-Res LDAC 75h",
+   "cat": "headsets",
+   "store": "ali",
+   "price": 171.5,
+   "oldPrice": 361.78,
+   "tag": "Cyber Monday",
+   "coupon": "8876CU",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S24c5af4698fe4883addb137865804392l.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c4BruAuH",
+   "available": true
+  },
+  {
+   "id": "1005006915475056",
+   "name": "Webcam 4K EMEET S600 Sensor Sony Autofoco 1080p 60fps Streaming",
+   "cat": "pc",
+   "store": "ali",
+   "price": 208.83,
+   "oldPrice": 902.7,
+   "tag": "Cyber Monday",
+   "coupon": "AFFBF03",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S93570c55a7994c70b6f15c934d9998abz.jpg_480x480.jpg",
+   "link": "https://s.click.aliexpress.com/e/_c3gIjs8z",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "564780452.40826099262",
+   "name": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-Sync 24G50F",
+   "cat": "monitores",
+   "store": "shopee",
+   "price": 599.0,
+   "oldPrice": 1069.64,
+   "tag": "Cyber Monday",
+   "img": "https://down-tx-br.img.susercontent.com/sg-11134201-821fj-mgmb5t82svf026.webp",
+   "link": "https://s.shopee.com.br/907BFSU7Ji",
+   "available": true
+  },
+  {
+   "id": "1343318906.40084160591",
+   "name": "Monitor Gamer LG UltraGear 27\" FHD 144Hz IPS 27G411B-B",
+   "cat": "monitores",
+   "store": "shopee",
+   "price": 811.85,
+   "oldPrice": 1176.59,
+   "tag": "Cyber Monday",
+   "img": "https://down-tx-br.img.susercontent.com/br-11134207-820me-msmwwza1qebpc7.webp",
+   "link": "https://s.shopee.com.br/60TZfx1sci",
+   "available": true
+  },
+  {
+   "id": "811034337.58204705757",
+   "name": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
+   "cat": "cozinha",
+   "store": "shopee",
+   "price": 349.9,
+   "oldPrice": 479.32,
+   "tag": "Cyber Monday",
+   "img": "https://down-tx-br.img.susercontent.com/sg-11134201-825bb-muw81q77356v3f.webp",
+   "link": "https://s.shopee.com.br/5AuSgSUdwi",
+   "available": true,
+   "featured": true
+  },
+  {
+   "id": "627750190.22798875695",
+   "name": "Headset Gamer TGT Diver V2 Rainbow Drivers 40mm Preto",
+   "cat": "headsets",
+   "store": "shopee",
+   "price": 56.02,
+   "oldPrice": 175.06,
+   "tag": "Cyber Monday",
+   "img": "https://down-tx-br.img.susercontent.com/br-11134207-81z1k-mf1f34sgcnwkd3.webp",
+   "link": "https://s.shopee.com.br/4LLLgiz4A7",
+   "available": true
+  },
+  {
+   "id": "344381236.50801661798",
+   "name": "Caixa de Som Bluetooth JBL Boombox 4 com Auracast IP68 Azul",
+   "cat": "headsets",
+   "store": "shopee",
+   "price": 2319.99,
+   "oldPrice": 3866.65,
+   "tag": "Cyber Monday",
+   "img": "https://down-tx-br.img.susercontent.com/sg-11134201-821d7-mh7w8c1tekg93a.webp",
+   "link": "https://s.shopee.com.br/2LaHJJiHXc",
+   "available": true
+  },
+  {
+   "id": "873865538.19898322391",
+   "name": "Tablet Xiaomi Redmi Pad 2 Wi-Fi 128GB / 256GB Versão Global Lacrado",
+   "cat": "celulares",
+   "store": "shopee",
+   "price": 1459.0,
+   "oldPrice": 2391.8,
+   "tag": "Cyber Monday",
+   "img": "https://down-tx-br.img.susercontent.com/br-11134207-81zu6-mksnbdpyuz9cf4.webp",
+   "link": "https://s.shopee.com.br/1W1AJx309J",
+   "available": true
+  },
   {
    "id": "1uew319",
    "name": "Smartwatch Samsung Galaxy Watch8 44mm Bluetooth Preto Grafite Milanês",
@@ -251,8 +534,7 @@
    "tag": "Black Friday",
    "img": "https://down-tx-br.img.susercontent.com/br-11134207-81z1k-me9rity3qqkg1d.webp",
    "link": "https://s.shopee.com.br/3g5a5YNs4q",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "1738139377.58267394271",
@@ -369,8 +651,7 @@
    "tag": "Black Friday",
    "img": "https://http2.mlstatic.com/D_NQ_NP_874400-MLA106481154366_022026-O.webp",
    "link": "https://meli.la/1NiQxoV",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "29Esddn",
@@ -382,8 +663,7 @@
    "tag": "Black Friday",
    "img": "https://http2.mlstatic.com/D_NQ_NP_900387-MLA109507200694_042026-O.webp",
    "link": "https://meli.la/29Esddn",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "2nNJhFa",
@@ -600,8 +880,7 @@
    "tag": "Black Friday",
    "img": "https://m.media-amazon.com/images/I/51eXx5aygrL._AC_SY355_.jpg",
    "link": "https://www.amazon.com.br/dp/B091CSSXLC?tag=nlgstore-20",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "B0CRHN3M8D",
@@ -665,7 +944,6 @@
    "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se014fbfa04254baa912ce0d96ee03b29o.jpg_480x480.jpg",
    "link": "https://s.click.aliexpress.com/e/_c4DYlrDB",
    "available": true,
-   "featured": true,
    "coupon": "BLACKAE2"
   },
   {
@@ -692,8 +970,7 @@
    "tag": "Black Friday",
    "img": "https://ae-pic-a1.aliexpress-media.com/kf/S490c8d10f16e49129020d63f9a34f65b3.jpg_480x480.jpg",
    "link": "https://s.click.aliexpress.com/e/_c3l6Jya5",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "1005012122397943",
@@ -893,8 +1170,7 @@
    "tag": "Black Friday",
    "img": "https://ae-pic-a1.aliexpress-media.com/kf/S775f5c2b190d40d299b33054279e9306q.jpg_480x480.jpg",
    "link": "https://s.click.aliexpress.com/e/_c4WMfhdR",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "B07Y2G7VX5",
@@ -918,8 +1194,7 @@
    "tag": "Black Friday",
    "img": "https://m.media-amazon.com/images/I/51HaCM8wFcL._AC_SL1000_.jpg",
    "link": "https://www.amazon.com.br/dp/B07QQB9VCV?tag=nlgstore-20",
-   "available": true,
-   "featured": true
+   "available": true
   },
   {
    "id": "B07K11FVBY",
@@ -1317,19 +1592,6 @@
    "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa898ef103a444c3d84f775dc19ae934am.png_480x480.png",
    "link": "https://s.click.aliexpress.com/e/_c4bAfGkx",
    "available": true,
-   "coupon": "BLACKAE2"
-  },
-  {
-   "id": "1005010182516019",
-   "name": "Controle 8BitDo Pro 3 sem fio com Sticks TMR (Switch 1 e 2, PC e Apple)",
-   "cat": "controles",
-   "store": "ali",
-   "price": 240.47,
-   "oldPrice": 436.95,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7c7b865d3f704637835f981e0bec32df1.jpg_480x480.jpg",
-   "link": "https://s.click.aliexpress.com/e/_c4cDZPhv",
-   "available": true,
-   "tag": "Black Friday",
    "coupon": "BLACKAE2"
   },
   {
